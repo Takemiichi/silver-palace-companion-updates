@@ -1,46 +1,26 @@
 # Silver Palace Companion | Actualizaciones
 
-Repositorio público de metadatos y recursos de actualización para **Silver Palace Companion**.
+Repositorio público de metadatos para **Silver Palace Companion**.
 
-- Aplicación de escritorio actual: **0.3.21**
+- Versión de escritorio con conexión al repositorio: **0.3.22**
 - Rama estable: `main`
-- Ruta prevista del manifiesto: `resources/resources_manifest.json`
-- URL pública prevista: https://raw.githubusercontent.com/Takemiichi/silver-palace-companion-updates/main/resources/resources_manifest.json
+- Manifiesto: [`resources/resources_manifest.json`](resources/resources_manifest.json)
+- URL usada por la aplicación: https://raw.githubusercontent.com/Takemiichi/silver-palace-companion-updates/main/resources/resources_manifest.json
 
-## Estado
+## Estado actual
 
-**Preparación inicial. Las actualizaciones remotas de imágenes todavía no están activadas.**
+**Conexión preparada. Recursos visuales pendientes de autorización.**
 
-El cliente 0.3.21 exige un manifiesto compatible con `schema_version: 1` y al menos una entrada válida en `assets`. No se publica un manifiesto activo hasta disponer de archivos WebP que puedan redistribuirse legalmente y cuyas sumas SHA-256 y tamaños se hayan calculado sobre los archivos definitivos.
+El manifiesto activo utiliza `schema_version: 1`, `status: awaiting_permission` y una lista `assets` vacía. La aplicación 0.3.22 reconoce este estado, confirma que el repositorio responde y conserva intactas las tarjetas locales. No se ofrecen descargas hasta que exista autorización para redistribuir los archivos.
 
-## Estructura prevista
+## Publicación futura
 
-```
-resources/
-  README.md
-  resources_manifest.json          # Se publicará al autorizar los recursos
-  portraits/
-    <id>_titlecard.webp
-```
+Cuando los titulares confirmen por escrito los permisos, el manifiesto podrá cambiar a `status: published` e incluir una entrada por cada archivo WebP autorizado. Cada entrada deberá contener `id`, `filename`, `url`, `sha256` y `size_bytes`.
 
-El ejemplo de formato está en `resources/resources_manifest.example.json`. **No es un manifiesto activo** y no debe renombrarse ni usarse para configurar el cliente.
-
-## Formato que valida Silver Palace Companion 0.3.21
-
-Cada elemento de `assets` contiene:
-
-- `id`: identificador permitido por la aplicación.
-- `filename`: exactamente `<id>_titlecard.webp`.
-- `url`: ruta HTTPS relativa al manifiesto, normalmente `portraits/<filename>`.
-- `sha256`: SHA-256 hexadecimal de 64 caracteres del archivo final.
-- `size_bytes`: tamaño exacto en bytes.
-
-El cliente verifica el formato WebP, el ID, el nombre, el tamaño (si se indica) y SHA-256. Descarga solo imágenes nuevas o modificadas y conserva el archivo anterior si falla la validación.
+La aplicación verifica HTTPS, IDs permitidos, nombre exacto, formato WebP, tamaño y SHA-256 antes de reemplazar un archivo local.
 
 ## Derechos y atribución
 
-Los retratos, ilustraciones, tarjetas y demás materiales del juego pertenecen a sus respectivos titulares. Este repositorio no redistribuirá esos materiales hasta confirmar que existe autorización para hacerlo. La atribución por sí sola no equivale a permiso de redistribución.
-
-## Aviso
+Las ilustraciones, retratos y tarjetas del juego pertenecen a sus respectivos titulares. Este repositorio no redistribuirá esos materiales mientras no se confirme la autorización aplicable. La atribución por sí sola no concede derechos de redistribución.
 
 Silver Palace Companion es un proyecto comunitario no oficial y no está afiliado con Elementa.
