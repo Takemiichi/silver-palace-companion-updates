@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "product": "silver-palace-companion",
+  "channel": "stable",
+  "status": "monitoring",
+  "minimum_companion_version": "0.3.39",
+  "game_version_latest": "1.0",
+  "game_version_verified_at": "2026-12-12",
+  "data_version": "0.0.0",
+  "published_at_utc": "2026-12-23T23:59:00Z",
+  "package": null,
+  "notes_es": [
+    "Canal de actualizaciones de datos conectado correctamente.",
+    "La version 1.0 es la ultima version identificada en el calendario oficial consultado.",
+    "Todavia no hay un paquete comunitario de datos curados publicado para descargar.",
+    "La sincronizacion automatica existente de fichas sigue funcionando por separado.",
+    "Los paquetes futuros se comprobaran mediante SHA-256 y requeriran confirmacion antes de aplicarse."
+  ],
+  "sources": [
+    {
+      "type": "official",
+      "title": "Calendario oficial de versiones",
+      "url": "https://silverpalace.elementagames.com/es-es/newsDetail?id=213",
+      "published_at": "2026-12-12"
+    },
+    {
+      "type": "official",
+      "title": "Una carta del estudio Silver Palace",
+      "url": "https://silverpalace.elementagames.com/es-es/newsDetail?id=381",
+      "published_at": "2026-12-19"
+    }
+  ]
+}
