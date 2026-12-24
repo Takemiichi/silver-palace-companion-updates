@@ -2,19 +2,24 @@
   "schema_version": 1,
   "product": "silver-palace-companion",
   "channel": "stable",
-  "status": "monitoring",
-  "minimum_companion_version": "0.3.39",
+  "status": "published",
+  "minimum_companion_version": "0.3.44",
   "game_version_latest": "1.0",
   "game_version_verified_at": "2026-12-12",
-  "data_version": "0.0.0",
-  "published_at_utc": "2026-12-23T23:59:00Z",
-  "package": null,
+  "data_version": "1.0.1",
+  "published_at_utc": "2026-12-24T17:20:00Z",
+  "package": {
+    "filename": "spc-tier-list-1.0.1.json",
+    "url": "https://raw.githubusercontent.com/Takemiichi/silver-palace-companion-updates/main/updates/packages/spc-tier-list-1.0.1.json",
+    "sha256": "6083d56e4141e855acf72c70df5dda3cdbb42ea5498d6e583da189822757163b",
+    "size_bytes": 7680
+  },
   "notes_es": [
-    "Canal de actualizaciones de datos conectado correctamente.",
-    "La version 1.0 es la ultima version identificada en el calendario oficial consultado.",
-    "Todavia no hay un paquete comunitario de datos curados publicado para descargar.",
-    "La sincronizacion automatica existente de fichas sigue funcionando por separado.",
-    "Los paquetes futuros se comprobaran mediante SHA-256 y requeriran confirmacion antes de aplicarse."
+    "Tier List de la version 1.0 revalidada el 24-12-2026.",
+    "20 clasificaciones por funcion y seis composiciones comunitarias.",
+    "La fuente consultada no habia publicado cambios desde el 19-12-2026; se conserva la clasificacion documentada.",
+    "La Tier List se actualiza de forma independiente del catalogo de personajes.",
+    "La aplicacion crea una copia de seguridad y solicita confirmacion antes de aplicar el paquete."
   ],
   "sources": [
     {
